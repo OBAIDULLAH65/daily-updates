@@ -19,3 +19,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - SOS pitch sent to Lambeth Hochwald (Realtor.com, "Artificial Christmas Tree Mistakes") after Mim's approval.
 - AnyPC relay updated three times: 57d9e99 (FIX-317, 15/15 checks), a0496ac (FIX-318, unlock web page, 17/17 checks), 02d0340 (FIX-319, agent unlock, 18/18 checks); Render still on build 33.
 - Video-031: live price patched to $70.26 (6th straight daily move); voice-over 23/51, build still gated on memory.
+
+## 2026-12-11
+
+- Morning check: inspector HEALTHY, all 3 backup tiers OK; income still $0 (0 orders in 60 days) — conversion remains the main break.
+- WooCommerce auto-updated 11.3.1 → 11.3.2, then FIX-322 closed the "security update failed" report: stale update cache cleared (0 pending), missing DROP privilege granted, and the update script hardened so a database error can never pass silently again.
+- Multi-currency price mismatch fixed: 19 of 57 products had lagging non-USD prices (biggest gap $47.00); after the sync retry it is 0 of 57, verified live.
+- Social pattern fix (FIX-321) proven holding in the live day-plan: four cooled products excluded until Dec 17, caption pools 20/20/20 with retired lines gone, first-post times spread across days; posting clean 10/10.
+- Affiliate direction decided: Sovrn Commerce first (manual vetted links only, never the site-wide script), then Walmart, eBay, Amazon last; signup deferred by Mim, W-8BEN only when income starts.
+- Video-031 (Tribit StormBox 2): price patched to $70.16 (7th straight daily move); voice-over still 23/51, build gated on memory — not preview-ready yet.
