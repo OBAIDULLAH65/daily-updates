@@ -28,3 +28,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - Social pattern fix (FIX-321) proven holding in the live day-plan: four cooled products excluded until Dec 17, caption pools 20/20/20 with retired lines gone, first-post times spread across days; posting clean 10/10.
 - Affiliate direction decided: Sovrn Commerce first (manual vetted links only, never the site-wide script), then Walmart, eBay, Amazon last; signup deferred by Mim, W-8BEN only when income starts.
 - Video-031 (Tribit StormBox 2): price patched to $70.16 (7th straight daily move); voice-over still 23/51, build gated on memory — not preview-ready yet.
+
+## 2026-12-12
+
+- Morning system check: inspector HEALTHY, all 3 backup tiers OK; income still $0 with 0 orders in 60 days.
+- Blog line restarted (FIX-324): the stuck volume date rolled to today and a roughly 1,050-word 70mai T800 draft was generated at the re-verified $214.51 price; it awaits editorial review before publishing.
+- SEO fix (FIX-325): rewrote the T800E review meta description so the search snippet shows a clean summary instead of cut-off affiliate disclosure; verified live in a real browser.
+- Social posting clean 10/10 with no violations; the pattern-fix cool-downs and new caption lines are holding.
+- Video 031 (Tribit StormBox 2) is uploaded and scheduled: long tonight 23:00 Dhaka, Short tomorrow 00:00, with voice, text and thumbnail all consistent at $68.29.
+- Price lag improved to 1 of 57 products (biggest gap $5.80); the latest price-refresh run was still in progress, outcome UNKNOWN.
