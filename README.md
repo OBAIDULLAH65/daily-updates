@@ -37,3 +37,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - Social posting clean 10/10 with no violations; the pattern-fix cool-downs and new caption lines are holding.
 - Video 031 (Tribit StormBox 2) is uploaded and scheduled: long tonight 23:00 Dhaka, Short tomorrow 00:00, with voice, text and thumbnail all consistent at $68.29.
 - Price lag improved to 1 of 57 products (biggest gap $5.80); the latest price-refresh run was still in progress, outcome UNKNOWN.
+
+## 2026-12-13
+
+- Morning and weekly system checks: inspector HEALTHY, all 3 backup tiers OK; income still $0 with 0 orders in 60 days, so conversion remains the main break.
+- SEO fix (FIX-329): rewrote the /guides/ meta description to name the actual guides instead of generic text; verified live. Search Console: 649 impressions, 6 clicks, average position 20.6.
+- Corrected drifted prices across all six published guides and verified them live — biggest moves: TRITON $127.89 to $55.89, BLAZE $138.39 to $153.49, C2 MAX $93.09 to $85.09.
+- Video 031 (Tribit StormBox 2) post-publish work finished: long video and Short live, pinned comments and AI disclosure set, shared to Facebook, Instagram and TikTok. Video 032 is scheduled for tonight 23:00 Dhaka, Short tomorrow 00:00.
+- AnyPC testing through builds 96–100: screenshots back to readable 1280x720 in about 0.65 seconds, ping about 0.35–0.40 seconds, and clipboard, open_app and mouse drag confirmed fixed; SmartScreen clicking is still unproven.
+- Bolun build-24 was reinstalled on the laptop and opened Ready with microphone and Bengali + English models ready; size-reduction research found a path from about 1.93 GB to about 1.1 GB without much quality loss.
