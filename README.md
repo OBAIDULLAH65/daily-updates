@@ -46,3 +46,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - Video 031 (Tribit StormBox 2) post-publish work finished: long video and Short live, pinned comments and AI disclosure set, shared to Facebook, Instagram and TikTok. Video 032 is scheduled for tonight 23:00 Dhaka, Short tomorrow 00:00.
 - AnyPC testing through builds 96–100: screenshots back to readable 1280x720 in about 0.65 seconds, ping about 0.35–0.40 seconds, and clipboard, open_app and mouse drag confirmed fixed; SmartScreen clicking is still unproven.
 - Bolun build-24 was reinstalled on the laptop and opened Ready with microphone and Bengali + English models ready; size-reduction research found a path from about 1.93 GB to about 1.1 GB without much quality loss.
+
+## 2026-12-14
+
+- Morning system check: inspector HEALTHY, all 3 backup tiers OK; income still $0 with 0 orders, so conversion remains the main break.
+- Cleared the 15 long-blocked social posts to zero: 1 MCHOSE mouse Facebook post was rewritten, passed the gate and queued, and 14 old LinkedIn/Blogger posts were discarded after a backup because there is no posting route to those places.
+- SEO fix (FIX-333): repaired the broken /contact/ meta description and verified the exact text live in a real browser; Search Console shows 675 impressions, 6 clicks and average position 20.5.
+- Social posting was clean 10/10 with no violations, and the pattern-fix cool-downs are holding for a third day.
+- Video 032 post-publish work is complete across YouTube, Facebook, Instagram and TikTok; video 033 (70mai A810) is built with voice generated on the VPS and is awaiting approval before upload.
+- AnyPC build 115 was confirmed applied on the laptop and auto-returned ON with no manual restart; screenshot transport and SmartScreen clicking are still unproven, and the relay stays on build 91.
