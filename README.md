@@ -55,3 +55,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - Social posting was clean 10/10 with no violations, and the pattern-fix cool-downs are holding for a third day.
 - Video 032 post-publish work is complete across YouTube, Facebook, Instagram and TikTok; video 033 (70mai A810) is built with voice generated on the VPS and is awaiting approval before upload.
 - AnyPC build 115 was confirmed applied on the laptop and auto-returned ON with no manual restart; screenshot transport and SmartScreen clicking are still unproven, and the relay stays on build 91.
+
+## 2026-12-15
+
+- Morning system check: inspector HEALTHY, all 3 backup tiers OK, social blocked posts at zero; income still $0 with 0 orders, so conversion remains the main break.
+- Price-leg lag jumped to 36 of 57 products (biggest gap $60.32): the fresh USD price was correct but the multi-currency leg was stale because the sync had yielded to a running refresh and never re-ran; the sync was relaunched after a backup, with the lag dropping still UNKNOWN.
+- SEO fix (FIX-334): rewrote the BOOSTER U1 product meta description that was truncated and carried a stale $114.66 price; the served meta was verified and the browser check passed. Search Console: 711 impressions, 6 clicks, average position 20.5.
+- Video 033 post-publish work is complete across YouTube, Facebook, Instagram and TikTok; video 034 (Tribit StormBox Micro 2, $50.90) is built with cloned voice via the VPS and is awaiting approval — nothing uploaded yet.
+- AnyPC: standby wake and SmartScreen clicking were both proven owner-present (build 126, relay 114); relay 116 was then deployed after a security check, and build 130 fixed the Live View start result, with a session proven past 30 minutes.
+- GhostBrowser X live status page verified non-blank with training at round 305, though the page header still showed the stale round 99.
