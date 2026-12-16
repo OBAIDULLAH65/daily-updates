@@ -64,3 +64,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - Video 033 post-publish work is complete across YouTube, Facebook, Instagram and TikTok; video 034 (Tribit StormBox Micro 2, $50.90) is built with cloned voice via the VPS and is awaiting approval — nothing uploaded yet.
 - AnyPC: standby wake and SmartScreen clicking were both proven owner-present (build 126, relay 114); relay 116 was then deployed after a security check, and build 130 fixed the Live View start result, with a session proven past 30 minutes.
 - GhostBrowser X live status page verified non-blank with training at round 305, though the page header still showed the stale round 99.
+
+## 2026-12-16
+
+- Morning system check: inspector HEALTHY, all 3 backup tiers OK, social blocked posts at zero; income still $0 with 0 orders, and price-leg lag improved to 28 of 57 products (down from 36).
+- SEO fix (FIX-335): the HAYLOU Watch 4S product meta description was truncated mid-phrase, so a new 107-character excerpt was set and verified live in a real browser. Search Console: 714 impressions, 6 clicks, average position 20.3.
+- Video 034 (Tribit StormBox Micro 2) post-publish work is complete: long video and Short public on YouTube with pinned comments and AI disclosure, and shared to Facebook, Instagram and TikTok. No video 035 was built — every candidate failed live price and listing verification.
+- Social posting supervision: 9 of 10 slots posted with no rule violations; one Facebook slot was skipped because the substitute pool was exhausted by the 30-day same-channel guard.
+- AnyPC builds 133 to 138 auto-applied on the laptop and were retested through the day (ping about 0.4 seconds, screenshots passing); build 139 was published, but its auto-update had not landed yet at the last check.
+- Bolun voice keyboard: found why listening showed no text, and pushed a floating ON/OFF side-widget fix that types directly at the cursor; the Windows build trigger is still blocked on GitHub sign-in.
