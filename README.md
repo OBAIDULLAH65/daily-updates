@@ -73,3 +73,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - Social posting supervision: 9 of 10 slots posted with no rule violations; one Facebook slot was skipped because the substitute pool was exhausted by the 30-day same-channel guard.
 - AnyPC builds 133 to 138 auto-applied on the laptop and were retested through the day (ping about 0.4 seconds, screenshots passing); build 139 was published, but its auto-update had not landed yet at the last check.
 - Bolun voice keyboard: found why listening showed no text, and pushed a floating ON/OFF side-widget fix that types directly at the cursor; the Windows build trigger is still blocked on GitHub sign-in.
+
+## 2026-12-17
+
+- Morning system check: inspector HEALTHY, all 3 backup tiers OK; income still $0 with 0 orders, so conversion remains the main break.
+- Multi-currency price sync fixed (FIX-337): batching 10 products per API call cut the run from about 11 hours to about 2 hours 25 minutes, with USD-leg lag verified at 0 of 57 at completion; by the morning check lag was back to 11 of 57 after the next USD cycle.
+- SEO fix (FIX-338): the KENSEN S15 product meta description was truncated with a stale price, so a new 100-character excerpt was set and verified live in a real browser after a full cache purge. Search Console: 697 impressions, 6 clicks, average position 22.0.
+- Three journalist pitches sent: Inc. Magazine (deleting things to innovate), TechFinitive (Asia tech recap), and CEO Medium (founder failure), the last through their form with confirmation received.
+- No video 035 was built for a second straight day — every candidate failed live price and listing verification, and the catalog needs fresh imports for the daily video program to continue.
+- AnyPC build 140 auto-updated on the laptop after an overnight offline period and was retested; a stale-feed download loop was found and reported, with the build 141 fix committed but its signed feed not yet published.
