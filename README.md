@@ -90,3 +90,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - WooCommerce is at 11.4.1 (latest, database current) with all plugins up to date, and the site returned HTTP 200 on the home and shop pages at the morning check.
 - Social posting supervision: 9 of 10 slots posted with no rule violations; one X slot was skipped because the substitute pool was exhausted. Six branded product candidates were found by web search to grow the small catalog, awaiting a choice on which to verify first — nothing imported yet.
 - AnyPC builds 142 to 149 auto-landed on the laptop through the morning and were retested: standby and last-off persistence, duplicate assistant rows, notification bell count, contrast, Connected wording and header garble were fixed. It is not final yet — owner-present standby and approval tests are still open.
+
+## 2026-12-19
+
+- Video 035 v2 (SEATAO VH5188 vacuum sealer) was approved after a live US price check confirmed $149 with free US shipping; the long video is scheduled for 23:00 Dhaka and the Short for 23:59 today, with pinned comment and AI disclosure still owed after publish. No video 036 was built — no catalog product met the eligibility rules.
+- Affiliate direction changed to the US market: AliExpress imports are stopped. Impact signup was completed and the site verified (FIX-340), but its Marketplace application was declined; a Skimlinks publisher application was submitted and is awaiting approval, with a payout risk found for Bangladesh that must be verified if approved. Rakuten, eBay and Amazon options were researched, with the signup decision still pending.
+- SEO fix (FIX-341): the /how-we-research/ page had an empty excerpt and a truncated meta description, so a new 149-character excerpt was set and verified live in a real browser. Search Console: 692 impressions, 5 clicks, average position 22.1.
+- Social posting supervision (ET Dec 18) was clean 10/10 with no rule violations — the first fully clean day after the skips and exceptions of Dec 15–17.
+- AnyPC build 150 auto-landed on the laptop and was retested with no regression (ping, screenshot, windows and git run all passing); its new reject-block feature still needs an owner-present live test, so it is not final yet.
+- Kaggle "Name That LLM": the first submission scored 0.754, ranking 368 of 10,357 teams, with the top-10 cutoff at 0.818.
