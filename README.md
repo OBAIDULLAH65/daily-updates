@@ -108,3 +108,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - AnyPC build 151 auto-installed on the laptop and was retested (ping, screenshot, windows and run all passing); it is not final yet, with owner-present tests still open.
 - Morning check: inspector healthy and all backup tiers OK, but income is still $0 with 0 orders, and the price-refresh outcome remains UNKNOWN.
 - Kaggle Santa 2026 score improved from 124,208 to 124,184 (lower is better), verified and submitted.
+
+## 2026-12-21
+
+- Six Waterdrop product cards went live on ShopMartify through the existing product pipeline — G3P600, G3P800 and K6 in the morning, then X8 UV, G2P600 and N1 from the first daily Rakuten run — taking the catalog price file from 54 to 60 products, with browser-verified buy buttons and merchant-aware "Check Price at Waterdrop" labels.
+- Fixed the stuck USD price refresh (FIX-355): a stale status line from 17 December made every run return "already-running", so prices stayed four days old. The status reader now uses the last status line, the re-run finished for 57 products, and the multi-currency sync completed for 54 products in 12 currencies.
+- SEO daily fix (FIX-354): the Galanz oven product meta description was truncated, so a shorter excerpt was set and verified live in a real browser after a full cache purge. Search Console: 675 impressions, 5 clicks, average position 22.5.
+- AnyPC build 162 self-installed on the laptop over build 161 with no manual update press or restart, and ping, windows, run and screenshot retests passed; it is not final yet, with owner-present tests still open.
+- Bolun voice keyboard: a Bengali and English spell check was pushed to the voice-keyboard repo, and an improved branch with a real Hunspell parser passed 11 of 11 tests; merge, Windows build and live laptop test are still pending.
+- Kaggle Santa 2026: the score improved from 124,178 to 124,163 (lower is better) and was submitted, ranking 804 of 6,897, with a 24-hour solver arrangement now running on free compute.
