@@ -126,3 +126,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - Morning system check: inspector healthy and all backup tiers OK; income is still $0 with 0 orders, so conversion remains the main break.
 - GitHub housekeeping: verified a $0 Actions budget so storage overage cannot create a bill, and removed 16 old voice-keyboard releases, keeping only build 32; the account storage meter had not updated yet, so a recheck is still owed.
 - Kaggle Santa 2026: run 4 finished with no improvement (score unchanged at 124,163, lower is better) and run 5 was started; local solver continuity is still unproven.
+
+## 2026-12-23
+
+- Three Whirlpool microwave cards went live on ShopMartify through the existing Rakuten pipeline (FIX-367), taking the catalog from 63 to 66 products; 1-800Lighting rows were rejected fail-closed because their feed images were broken.
+- Fixed over-long Rakuten card titles (FIX-363): card lookup now matches normalised product IDs, the KitchenAid titles were shortened, and the shop and deals pages were verified with no title overflow.
+- Added a mandatory live price and rating re-check immediately before social dispatch (FIX-365), so a stale caption number is corrected or the slot is skipped fail-closed instead of posting.
+- SEO daily fix (FIX-364): the 70mai A410 Neo product meta was truncated with a stale price, so a clean excerpt was set and verified live in a real browser. Search Console: 661 impressions, 4 clicks, average position 23.4.
+- Shortened the lean price and multi-currency sync jitter (FIX-366) so the poller no longer times out before reporting; the multi-currency sync was later confirmed done for 12 currencies.
+- Video 036 (70mai A810S dash cam) was approved and scheduled for tonight at 23:00 (long) and 23:59 (Short) Dhaka time, with the $170.14 price re-verified.
