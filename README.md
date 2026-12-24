@@ -135,3 +135,11 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - SEO daily fix (FIX-364): the 70mai A410 Neo product meta was truncated with a stale price, so a clean excerpt was set and verified live in a real browser. Search Console: 661 impressions, 4 clicks, average position 23.4.
 - Shortened the lean price and multi-currency sync jitter (FIX-366) so the poller no longer times out before reporting; the multi-currency sync was later confirmed done for 12 currencies.
 - Video 036 (70mai A810S dash cam) was approved and scheduled for tonight at 23:00 (long) and 23:59 (Short) Dhaka time, with the $170.14 price re-verified.
+
+## 2026-12-24
+
+- Corrected the three Whirlpool microwave cards (FIX-372): capacities fixed to 0.7 and 0.9 cu ft against the official pages, dead affiliate links replaced with verified deeplinks, old slugs 301-redirected, and the feed adapter now rejects non-numeric offer IDs so this cannot ship again.
+- Investigated a VPS outage that took the site down for about 40 minutes (FIX-373): voice generation started on a memory-exhausted box and froze it. Voice generation now has a fail-closed RAM gate and runs in a memory-capped cgroup, so it can be killed on its own without freezing the server.
+- Published three Waterdrop under-sink filter cards through the existing Rakuten pipeline (FIX-374), taking the catalog from 66 to 69 products with destination-verified prices; Amana and Maytag rows were rejected fail-closed for broken images and an invalid publisher link.
+- SEO daily fix (FIX-371): the Leapmotor trunk-box review meta description was truncated mid-word, so a clean excerpt was set and verified in the served HTML and a real browser after a full cache purge. Search Console: 646 impressions, 4 clicks, average position 23.1.
+- Shortened the lean price and multi-currency sync poll budget to 20 minutes (FIX-370) after measuring that scheduler kill times vary widely, so a healthy long-running worker is no longer reported as a failure.
