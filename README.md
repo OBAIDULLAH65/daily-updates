@@ -143,3 +143,10 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - Published three Waterdrop under-sink filter cards through the existing Rakuten pipeline (FIX-374), taking the catalog from 66 to 69 products with destination-verified prices; Amana and Maytag rows were rejected fail-closed for broken images and an invalid publisher link.
 - SEO daily fix (FIX-371): the Leapmotor trunk-box review meta description was truncated mid-word, so a clean excerpt was set and verified in the served HTML and a real browser after a full cache purge. Search Console: 646 impressions, 4 clicks, average position 23.1.
 - Shortened the lean price and multi-currency sync poll budget to 20 minutes (FIX-370) after measuring that scheduler kill times vary widely, so a healthy long-running worker is no longer reported as a failure.
+
+## 2026-12-25
+- Removed 3 low-value AliExpress products from ShopMartify with full cascade cleanup and 301 redirects (catalog 69 to 66), browser-verified.
+- Added 3 Click & Grow Smart Garden products via Rakuten (catalog back to 69) with merchant-verified prices and affiliate links checked end to end.
+- Completed video-037 post-publish work: YouTube long + Short public, pinned comments, AI and paid-promotion disclosures, Facebook/Instagram/TikTok cross-posts live.
+- SEO fix: gave the /blog/ page a descriptive title to stop it competing with /guides/ in search.
+- Kaggle Santa 2026 score improved to 123,795 with a verified bank-harvest merge (1000/1000 valid).
