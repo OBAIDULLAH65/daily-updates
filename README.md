@@ -159,3 +159,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - Three Rakuten product cards went live (FIX-379), taking the catalog from 69 to 72: Anker SOLIX EverFrost 2 58L ($999.99), TOV Furniture Tempo Marble Round Side Table ($203.15) and KitchenAid KGCP334RXX ($296).
 - Video 038 (Click & Grow Smart Garden 3, $99.96 re-verified) was built, approved and scheduled for tonight at 23:00 (long) and 23:59 (Short) Dhaka time; post-publish disclosures and cross-posts are still owed after it goes live.
 - AnyPC build 165 auto-updated on the laptop by itself and core retests passed (ping, windows, run, screenshot, readable region); it is not final yet, with owner-present wake, tooltip and display tests still open. Kaggle Santa 2026 improved to a verified 123,736 (lower is better), with a further merge to 123,732 submitted.
+
+## 2026-12-27
+
+- Removed the second batch of three AliExpress products (BRDCLIP clipper, RK61 keyboard and Tribit StormBox Mini+) with full cascade cleanup and merged 301 redirects; the catalog went from 72 to 69 products and the deals page was browser-verified.
+- Let Rakuten US products enter the social posting pool without a rating line (FIX-382): the eligible pool grew from 4 to 21 in a dry run, with the $30 floor, live price re-check and no-rating-claim rules kept.
+- Applied the weekly price corrections to all 6 published guides (FIX-383) and fixed the broken truncated meta description on the terms page (FIX-381); both were cache-purged and verified live in a real browser.
+- Fixed the approval pipeline's empty-detail failure (FIX-384): it now retries once on an empty gateway response and reports the real reason instead of a blank line.
+- AnyPC build 167 passed the owner-present wake-from-OFF test in about 2.5 seconds, down from about 7.5-8.2 seconds on build 166; the permission-OFF no-wake safety test also passed earlier today.
+- Built and scheduled video 039 (Anker SOLIX EverFrost 2 58L, $999.99 re-verified) for 23:00 and 23:59 Dhaka time after preview approval. Kaggle Santa 2026 improved to a verified 123,663 (1000/1000 valid, submitted).
