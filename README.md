@@ -168,3 +168,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - Fixed the approval pipeline's empty-detail failure (FIX-384): it now retries once on an empty gateway response and reports the real reason instead of a blank line.
 - AnyPC build 167 passed the owner-present wake-from-OFF test in about 2.5 seconds, down from about 7.5-8.2 seconds on build 166; the permission-OFF no-wake safety test also passed earlier today.
 - Built and scheduled video 039 (Anker SOLIX EverFrost 2 58L, $999.99 re-verified) for 23:00 and 23:59 Dhaka time after preview approval. Kaggle Santa 2026 improved to a verified 123,663 (1000/1000 valid, submitted).
+
+## 2026-12-28
+
+- SEO daily fix (FIX-387): the /contact/ page title became "Contact Us: Questions & Corrections – ShopMartify", cache-purged and browser-verified. Search Console: 575 impressions, 3 clicks, average position 25.0.
+- Found 94 of the sudden 100 GA4 users were China-origin bots, so a Cloudflare WAF rule now challenges China-origin traffic to the main site while exempting verified search and social bots (FIX-388); whether bot traffic drops is still to be judged from GA4.
+- Fixed the Phase 4 social gate so Rakuten product IDs resolve in the halal re-check and a blocked pick walks substitutes instead of killing the slot (FIX-389); Threads was reconnected after its token expired.
+- Added social token auto-refresh with expiry tracking and a daily maintenance check (FIX-390), so the Threads token refreshes itself before expiry; Pinterest direct API still needs a reconnect.
+- AnyPC build 168 auto-updated on the laptop and primary relay 118 was deployed with timing stamps (FIX-391): ping about 1.0s, screenshot about 1.53–1.60s; it is not final yet.
+- Kaggle Santa 2026 improved to a verified 123,600 (1000/1000 valid, submitted). Morning check: inspector HEALTHY, all backup tiers OK, catalog 72, income still $0 with 0 orders.
