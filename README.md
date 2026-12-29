@@ -177,3 +177,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - Added social token auto-refresh with expiry tracking and a daily maintenance check (FIX-390), so the Threads token refreshes itself before expiry; Pinterest direct API still needs a reconnect.
 - AnyPC build 168 auto-updated on the laptop and primary relay 118 was deployed with timing stamps (FIX-391): ping about 1.0s, screenshot about 1.53–1.60s; it is not final yet.
 - Kaggle Santa 2026 improved to a verified 123,600 (1000/1000 valid, submitted). Morning check: inspector HEALTHY, all backup tiers OK, catalog 72, income still $0 with 0 orders.
+
+## 2026-12-29
+
+- Amazon Associates was restarted: the old shopmartifygo-20 account was confirmed closed and a new ID, shopmartify-20, was approved for shopmartify.com, starting the 180-day clock to about 2027-06-27. The coffee grinder guide now carries 6 Amazon links with the tag held in one place for easy swapping, exact disclosure, and no hand-typed Amazon prices or ratings (FIX-400/FIX-401).
+- Published a new drip coffee maker guide comparing 4 picks (Ninja CE251, OXO Brew 9-Cup, Cuisinart DCC-3200 and Technivorm Moccamaster KBGV Select), then rewrote it professionally with clearly marked generated illustrations and a light, mobile-safe design, browser-verified (FIX-402 to FIX-408); a duplicate byline was later removed from both Amazon guides (FIX-414).
+- Rakuten daily adding (FIX-413) put three more cards live through the existing pipeline — Joseph Joseph Titan 30 bin $240, Escali Arti scale $39.95 and KitchenAid KGCP534RXX $341 — taking the catalog from 75 to 78, browser-verified including a buy-button click to the merchant.
+- Website fixes FIX-396 to FIX-399: Rakuten product pages no longer show one run-on text wall or internal IDs and hunter notes (13 of 27 audited pages had internal notes, removed and re-audited clean), and categories were reorganised with the old home-lifestyle category 301-redirecting to Kitchen & Water.
+- SEO daily fix (FIX-395): the KENSEN S15 title typo "Tirmmer" was corrected to "Trimmer" with the URL unchanged, cache-purged and browser-verified. Search Console: 558 impressions, 3 clicks, average position 24.5.
+- Phase 4 social posting for ET 2026-12-28 posted a clean 10 of 10 slots with no violations. Kaggle Santa 2026 improved to a verified 123,591 (1000/1000 valid, submitted); morning check: inspector HEALTHY, income still $0 with 0 orders.
