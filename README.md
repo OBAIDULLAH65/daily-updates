@@ -186,3 +186,12 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - Website fixes FIX-396 to FIX-399: Rakuten product pages no longer show one run-on text wall or internal IDs and hunter notes (13 of 27 audited pages had internal notes, removed and re-audited clean), and categories were reorganised with the old home-lifestyle category 301-redirecting to Kitchen & Water.
 - SEO daily fix (FIX-395): the KENSEN S15 title typo "Tirmmer" was corrected to "Trimmer" with the URL unchanged, cache-purged and browser-verified. Search Console: 558 impressions, 3 clicks, average position 24.5.
 - Phase 4 social posting for ET 2026-12-28 posted a clean 10 of 10 slots with no violations. Kaggle Santa 2026 improved to a verified 123,591 (1000/1000 valid, submitted); morning check: inspector HEALTHY, income still $0 with 0 orders.
+
+## 2026-12-30
+
+- Render audit fixes (FIX-430): product card titles are now capped at 70 characters instead of showing long seller titles, a broken guide image was repaired, and Amazon product pages now emit truthful Product JSON-LD without invented prices or ratings.
+- Fixed the admin panel redirect leaking the internal localhost address (FIX-431); the public admin URL now redirects to its own login page, verified externally.
+- Cleaned a seller-title prefix from the 70mai A410 Neo product title for SEO, URL unchanged, cache-purged and browser-verified.
+- Instagram publishing now retries with a fresh media container when Meta reports the just-created container as not found (FIX-432), instead of losing the posting slot.
+- Three Bloomingdale's kitchen products went live through the Rakuten pipeline (FIX-433) in the correct category first time, with prices and buy buttons verified at the merchant.
+- Replaced duplicated Amazon product illustrations with 28 distinct type-appropriate illustrations (FIX-434), so every Amazon card now shows its own image, still clearly labelled as an illustration.
