@@ -195,3 +195,11 @@ A short daily log of what I built, fixed and shipped — one entry per day.
 - Instagram publishing now retries with a fresh media container when Meta reports the just-created container as not found (FIX-432), instead of losing the posting slot.
 - Three Bloomingdale's kitchen products went live through the Rakuten pipeline (FIX-433) in the correct category first time, with prices and buy buttons verified at the merchant.
 - Replaced duplicated Amazon product illustrations with 28 distinct type-appropriate illustrations (FIX-434), so every Amazon card now shows its own image, still clearly labelled as an illustration.
+
+## 2026-12-31
+
+- Professional audit (FIX-436) checked 83 product pages: homepage duplicate product images were fixed so each Amazon product shows its own illustration, and the empty Fashion category was removed from the homepage and footer.
+- Added an honest "Before you buy" section to every product page covering delivery, warranty, returns, box contents and variant checks, with wording to confirm details on the seller listing and nothing invented.
+- Rakuten daily adding (FIX-437) put three more kitchen cards live — the first Sam's Club products (Cuisinart air fryer oven and Midea toaster oven air fryer) plus a Wusthof shears set from Bloomingdale's — taking the catalog from 81 to 84, with prices and buy buttons verified at the merchant.
+- Sent the requested dated affiliate-dashboard proof for a founder story well before its deadline; the article link is still awaited.
+- Kaggle Santa 2026 improved to a verified 123,526 (1000/1000 valid, submitted), and the next solver run was started.
